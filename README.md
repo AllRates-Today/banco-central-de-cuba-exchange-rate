@@ -32,49 +32,49 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-11 by Banco Central de Cuba — 39 rates. Updated 2026-12-11.</summary>
+<summary>Table as text: published 2026-12-14 by Banco Central de Cuba — 39 rates. Updated 2026-12-15.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
-| AUD | CUP | official | 15.678 |
-| AUD | CUP | public | 78.39 |
-| AUD | CUP | special | 599.03025 |
-| CAD | CUP | official | 16.67246 |
-| CAD | CUP | public | 83.36228 |
-| CAD | CUP | special | 637.02675 |
-| CHF | CUP | official | 27.77939 |
-| CHF | CUP | public | 138.89693 |
-| CHF | CUP | special | 1061.40402 |
-| CNY | CUP | official | 3.59349 |
-| CNY | CUP | public | 17.96743 |
-| CNY | CUP | special | 137.30114 |
-| DKK | CUP | official | 3.46335 |
-| DKK | CUP | public | 17.31677 |
-| DKK | CUP | special | 132.32896 |
-| EUR | CUP | official | 25.8876 |
-| EUR | CUP | public | 129.438 |
-| EUR | CUP | special | 989.12205 |
-| GBP | CUP | official | 31.0524 |
-| GBP | CUP | public | 155.262 |
-| GBP | CUP | special | 1186.46045 |
-| JPY | CUP | official | 0.14845055 |
-| JPY | CUP | public | 0.74225274 |
-| JPY | CUP | special | 5.6721497 |
-| MXN | CUP | official | 1.20612 |
-| MXN | CUP | public | 6.03061 |
-| MXN | CUP | special | 46.08388 |
-| NOK | CUP | official | 2.41797 |
-| NOK | CUP | public | 12.08983 |
-| NOK | CUP | special | 92.38643 |
-| RUB | CUP | official | 0.29195 |
-| RUB | CUP | public | 1.45973 |
-| RUB | CUP | special | 11.15475 |
-| SEK | CUP | official | 2.29509 |
-| SEK | CUP | public | 11.47546 |
-| SEK | CUP | special | 87.69162 |
+| AUD | CUP | official | 15.6636 |
+| AUD | CUP | public | 78.318 |
+| AUD | CUP | special | 601.7433 |
+| CAD | CUP | official | 16.70611 |
+| CAD | CUP | public | 83.53056 |
+| CAD | CUP | special | 641.79312 |
+| CHF | CUP | official | 27.8277 |
+| CHF | CUP | public | 139.1385 |
+| CHF | CUP | special | 1069.04748 |
+| CNY | CUP | official | 3.59212 |
+| CNY | CUP | public | 17.96058 |
+| CNY | CUP | special | 137.9971 |
+| DKK | CUP | official | 3.46478 |
+| DKK | CUP | public | 17.32389 |
+| DKK | CUP | special | 133.10524 |
+| EUR | CUP | official | 25.8984 |
+| EUR | CUP | public | 129.492 |
+| EUR | CUP | special | 994.9302 |
+| GBP | CUP | official | 31.0296 |
+| GBP | CUP | public | 155.148 |
+| GBP | CUP | special | 1192.0538 |
+| JPY | CUP | official | 0.14886025 |
+| JPY | CUP | public | 0.74430237 |
+| JPY | CUP | special | 5.7188608 |
+| MXN | CUP | official | 1.20463 |
+| MXN | CUP | public | 6.02314 |
+| MXN | CUP | special | 46.27782 |
+| NOK | CUP | official | 2.40899 |
+| NOK | CUP | public | 12.04493 |
+| NOK | CUP | special | 92.54519 |
+| RUB | CUP | official | 0.28994 |
+| RUB | CUP | public | 1.44972 |
+| RUB | CUP | special | 11.13868 |
+| SEK | CUP | official | 2.29859 |
+| SEK | CUP | public | 11.49293 |
+| SEK | CUP | special | 88.30403 |
 | USD | CUP | official | 24 |
 | USD | CUP | public | 120 |
-| USD | CUP | special | 917 |
+| USD | CUP | special | 922 |
 
 </details>
 
